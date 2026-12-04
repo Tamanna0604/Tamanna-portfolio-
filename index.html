@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tamanna Bahete | Portfolio</title>
+<meta name="description" content="Portfolio of Tamanna Bahete, BSc IT graduate from Dehradun building websites with HTML, CSS and SQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #f6f2fb;
+    --ink: #2a1f3d;
+    --muted: #675d7a;
+    --card: #ffffff;
+    --line: #ddd3ec;
+    --accent: #7a3fd1;
+    --pop: #f2b134;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "DM Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    line-height: 1.65;
+    font-size: 17px;
+  }
+  h1, h2, h3 {
+    font-family: "Bricolage Grotesque", "Segoe UI", Arial, sans-serif;
+    line-height: 1.1;
+  }
+  a { color: var(--accent); }
+  a:focus-visible, button:focus-visible { outline: 3px solid var(--pop); outline-offset: 3px; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 22px; }
+
+  nav { padding: 18px 0; border-bottom: 1px solid var(--line); background: var(--bg); position: sticky; top: 0; z-index: 5; }
+  nav .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; }
+  nav strong { font-family: "Bricolage Grotesque", Arial, sans-serif; font-size: 1.15rem; }
+  nav ul { list-style: none; display: flex; gap: 20px; flex-wrap: wrap; }
+  nav a { text-decoration: none; color: var(--ink); font-weight: 500; }
+  nav a:hover { color: var(--accent); }
+
+  .hero { padding: 72px 0 56px; }
+  .hero h1 { font-size: clamp(2.6rem, 8vw, 5rem); font-weight: 800; letter-spacing: -0.02em; }
+  .hero p.lead { margin-top: 20px; max-width: 34em; font-size: 1.2rem; color: var(--muted); }
+  .hero .actions { margin-top: 30px; display: flex; gap: 12px; flex-wrap: wrap; }
+  .btn {
+    display: inline-block; padding: 12px 22px; border-radius: 999px;
+    text-decoration: none; font-weight: 500; border: 2px solid var(--ink);
+  }
+  .btn.primary { background: var(--ink); color: #fff; }
+  .btn.primary:hover { background: var(--accent); border-color: var(--accent); }
+  .btn.ghost { color: var(--ink); background: transparent; }
+  .btn.ghost:hover { background: var(--pop); border-color: var(--pop); }
+
+  section { padding: 52px 0; border-top: 1px solid var(--line); }
+  section h2 { font-size: 2rem; margin-bottom: 24px; }
+
+  .about p { max-width: 38em; margin-bottom: 14px; }
+  .facts { margin-top: 18px; display: grid; gap: 10px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
+  .facts div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 14px 18px; }
+  .facts span { display: block; color: var(--muted); font-size: 0.9rem; }
+
+  .skills { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .skills h3 { font-size: 1.15rem; margin-bottom: 10px; }
+  .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
+  .tags li { background: var(--card); border: 1px solid var(--line); border-radius: 999px; padding: 5px 15px; font-size: 0.95rem; }
+  .tags.adv li { border-color: var(--accent); }
+
+  .projects { display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+  .project { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 24px; display: flex; flex-direction: column; gap: 10px; }
+  .project h3 { font-size: 1.35rem; }
+  .project p { color: var(--muted); flex: 1; }
+  .project .built { font-size: 0.92rem; }
+  .project .links { display: flex; gap: 16px; flex-wrap: wrap; font-weight: 500; }
+
+  .contact p { margin-bottom: 8px; }
+  footer { padding: 28px 0 40px; color: var(--muted); font-size: 0.92rem; border-top: 1px solid var(--line); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Tamanna Bahete</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Hi, I'm Tamanna.<br>I build websites.</h1>
+    <p class="lead">BSc IT graduate from Dehradun. I make clean web pages with HTML and CSS, work with SQL databases, and use AI tools to build faster.</p>
+    <div class="actions">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="about">
+    <div class="wrap">
+      <h2>About me</h2>
+      <p>I am a fresher who learns by building. I started with HTML and CSS, moved on to SQL, and I am now learning JavaScript and React.</p>
+      <p>I am looking for an entry-level role or internship where I can keep learning and ship real work.</p>
+      <div class="facts">
+        <div><span>Education</span>BSc IT, Alpine Group of Institutes (HNBGU)</div>
+        <div><span>Location</span>Dehradun, Uttarakhand</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h3>Core skills</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (learning)</li>
+            <li>GitHub</li>
+            <li>MS Excel</li>
+            <li>MS Word</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Advanced and growing</h3>
+          <ul class="tags adv">
+            <li>SQL</li>
+            <li>React (learning)</li>
+            <li>Claude</li>
+            <li>ChatGPT</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <div class="projects">
+
+        <article class="project">
+          <h3>Coffee brand landing page</h3>
+          <p>A responsive landing page for a coffee brand, built to practise layout, spacing and typography.</p>
+          <div class="built">Built with HTML, CSS</div>
+          <div class="links">
+            <a href="https://tamanna0604.github.io/Coffee-landing-/" target="_blank" rel="noopener">Live site</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>EcoSort AI</h3>
+          <p>A waste sorting project that helps identify which bin an item belongs in.</p>
+          <div class="built">Built with HTML, CSS, JavaScript</div>
+          <div class="links">
+            <a href="https://tamanna0604.github.io/Eco-sort-ai/" target="_blank" rel="noopener">Live site</a>
+          </div>
+        </article>
+
+        <article class="project">
+          <h3>Coffee Shop SQL</h3>
+          <p>A beginner database project for a coffee shop, with tables and queries for products and orders.</p>
+          <div class="built">Built with SQL</div>
+          <div class="links">
+            <a href="https://tamanna0604.github.io/Coffee-shop-sql/" target="_blank" rel="noopener">Live page</a>
+            <a href="https://github.com/Tamanna0604/Coffee-shop-sql" target="_blank" rel="noopener">GitHub repo</a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:tamannamussoorie@gmail.com">tamannamussoorie@gmail.com</a></p>
+      <p>GitHub: <a href="https://github.com/Tamanna0604" target="_blank" rel="noopener">github.com/Tamanna0604</a></p>
+      <p>Location: Dehradun, Uttarakhand</p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 Tamanna Bahete</div>
+</footer>
+
+</body>
+</html>
